@@ -1,4 +1,8 @@
-# As of 12/1/2021
+## Note: For first time using Python plotting / Cartopy on Hera:
+Run the following script:
+`/scratch1/NCEPDEV/da/Cory.R.Martin/Python/ln_cartopy.sh`
+
+## As of 12/1/2021
 ```
 module use /scratch1/NCEPDEV/da/Cory.R.Martin/Modulefiles/python/
 module load plotioda
